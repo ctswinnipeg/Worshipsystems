@@ -1,4 +1,6 @@
-import { SPEAKERS, REGISTRATION_URL } from "../data/siteConfig";
+import { REGISTRATION_URL } from "../data/siteConfig";
+import { SPEAKERS } from "../data/Headshots/index";
+
 
 export default function Speakers() {
   return (

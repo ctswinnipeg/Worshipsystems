@@ -39,7 +39,7 @@ export default function Schedule() {
             Plan Your Experience
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
-            Conference <span className="text-sky-300">Schedule</span>
+            Schedule <span className="text-sky-300"> Comming Soon</span> {/* HERE YOU CAN UPDATE THE NAME BACK TO Conference schedual. "Schedual" cahnge it with "Conference" and COming soon change back to "Schedual"*/}
           </h2>
           <p className="text-blue-200/80 text-lg max-w-2xl mx-auto">
             One power-packed afternoon of learning, networking, and inspiration.
@@ -55,52 +55,10 @@ export default function Schedule() {
           </div>
         </div>
 
-        {/* Timeline */}
-        <div className="space-y-4">
-          {SCHEDULE.map((session, i) => {
-            const style = typeStyles[session.type];
-            const IconComponent = style.icon;
-            return (
-              <div
-                key={i}
-                className={`flex gap-4 sm:gap-6 items-start p-5 sm:p-6 rounded-2xl border backdrop-blur-sm transition-all duration-300 hover:scale-[1.01] ${
-                  session.type === "break"
-                    ? "bg-white/5 border-white/10"
-                    : "bg-white/10 border-white/15"
-                }`}
-              >
-                {/* Time */}
-                <div className="flex-shrink-0 text-center min-w-[70px]">
-                  <Clock size={14} className="text-sky-400 mx-auto mb-1" />
-                  <div className="text-sm font-bold text-white">
-                    {session.time}
-                  </div>
-                </div>
+        
+        {/* CHECK YOUR EMAIL FOR THIS PORTION OF THE CODE IF YOU WANT TO ADD SXHEDUAL DETAILS TO YOUR EVENT. PASTE IT HERE AND EDDIT CHANGES*/}
 
-                {/* Divider */}
-                <div className="hidden sm:block w-px h-16 bg-white/20 self-center" />
-
-                {/* Content */}
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-1">
-                    <IconComponent size={16} className={style.iconColor} />
-                    <span
-                      className={`text-xs font-semibold px-2 py-0.5 rounded-full ${style.badge}`}
-                    >
-                      {style.badgeText}
-                    </span>
-                  </div>
-                  <h3 className="text-lg font-bold text-white mb-1">
-                    {session.title}
-                  </h3>
-                  <p className="text-blue-200/70 text-sm leading-relaxed">
-                    {session.description}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
+        
       </div>
     </section>
   );

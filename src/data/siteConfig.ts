@@ -15,7 +15,7 @@
    ────────────────────────────────────────────── */
 export const SITE_INFO = {
   conferenceName: "Worship Systems Conference Winnipeg",
-  shortName: "WSC Winnipeg",
+  shortName: "Worship Systems Conference",
   tagline: "Empowering Churches Through Technology",
   description:
     "Join us for the premier worship technology conference in Winnipeg. Learn, connect, and grow with fellow worship leaders and tech professionals.",
@@ -40,7 +40,7 @@ export const REGISTRATION_URL =
 export const CONTACT_INFO = {
   phone: "431-336-1978",
   phoneRaw: "4313361978", // For tel: link (no dashes)
-  email: "worshipsystems@gmail.com",
+  email: "worshipsystemsconference@gmail.com",
   // 🌐 Add social media links below (leave empty string "" to hide)
   socials: {
     facebook: "",
@@ -178,62 +178,6 @@ export const SCHEDULE = [
   },
 ];
 
-/* ──────────────────────────────────────────────
-   🎤 SPEAKERS
-   
-   HOW TO UPDATE SPEAKER PHOTOS:
-   - Replace the "image" URL with your speaker's photo
-   - For best results, use square images (400x400 px)
-   - For local images, place in /public/images/speakers/
-     and use "/images/speakers/speaker-name.jpg"
-   ────────────────────────────────────────────── */
-export const SPEAKERS = [
-  {
-    name: "Joshua Alonge",
-    role: "Worship Technology Expert",
-    organization: "", // 📝 Add organization if known
-    // 📸 Replace this URL with Joshua Alonge's actual photo
-    image:
-      "D:\Headshots/joshua.jpg",
-    bio: "Bringing unique expertise in worship technology to help churches elevate their production quality.",
-  },
-  {
-    name: "Wole Adebari",
-    role: "Worship Technology Expert",
-    organization: "", // 📝 Add organization if known
-    // 📸 Replace this URL with Wole Adebari's actual photo
-    image:
-      "D:\Headshots/wole.jpg",
-    bio: "Passionate about equipping church tech teams with the knowledge and skills they need to serve with excellence.",
-  },
-  {
-    name: "Kunle Oluwasanmi",
-    role: "Worship Technology Expert",
-    organization: "", // 📝 Add organization if known
-    // 📸 Replace this URL with Kunle Oluwasanmi's actual photo
-    image:
-      "D:\Headshots/kunle.jpg",
-    bio: "Sharing practical insights on worship systems, helping churches create impactful worship experiences.",
-  },
-  {
-    name: "Sola Oluyemi",
-    role: "Worship Technology Expert",
-    organization: "", // 📝 Add organization if known
-    // 📸 Replace this URL with Sola Oluyemi's actual photo
-    image:
-      "D:\Headshots/sola.jpg",
-    bio: "Dedicated to raising the standard of worship technology in churches across Winnipeg and beyond.",
-  },
-  {
-    name: "Beston Uche",
-    role: "FOH Engineer and Host of Worship Systems Conference",
-    organization: "", // 📝 Add organization if known
-    // 📸 Replace this URL with Beston Uche's actual photo
-    image:
-      "D:\Headshots/beston.jpg",
-    bio: "Committed to empowering worship and media volunteers with practical, hands-on knowledge they can apply immediately.",
-  },
-];
 
 /* ──────────────────────────────────────────────
    ❓ FAQ SECTION

@@ -45,7 +45,7 @@ export default function Contact() {
         {/* Section Header */}
         <div className="text-center mb-14">
           <span className="inline-block px-4 py-1.5 bg-white/10 border border-white/20 text-sky-300 text-sm font-semibold rounded-full mb-4">
-            Get In Touch
+            Get In Touch Or Volunteer With Us
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
             Contact <span className="text-sky-300">Us</span>
@@ -165,7 +165,7 @@ export default function Contact() {
               className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 sm:p-8"
             >
               <h3 className="text-xl font-bold text-white mb-6">
-                Send Us a Message
+                For inquiry or volunteering, send us a message 
               </h3>
 
               <div className="space-y-5">
