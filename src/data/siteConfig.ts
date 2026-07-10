@@ -20,9 +20,9 @@ export const SITE_INFO = {
   description:
     "Join us for the premier worship technology conference in Winnipeg. Learn, connect, and grow with fellow worship leaders and tech professionals.",
   date: "August 8, 2026", // 📅 Update the event date here
-  time: "12:00 PM – 5:00 PM", // ⏰ Update the event time here
+  time: "12:00 PM - 5:00 PM", // ⏰ Update the event time here
   location: "Winnipeg, MB, Canada", // 📍 Update the venue/city here
-  venue: "TBD – Venue to be announced", // 🏛️ Update venue name here
+  venue: "341 Wilton Street,", // 🏛️ Update venue name here
   year: "2026",
 };
 

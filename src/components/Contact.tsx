@@ -13,7 +13,7 @@ export default function Contact() {
    * 📧 CONTACT FORM BEHAVIOR:
    * When the user clicks "Send Message", this opens their default
    * email client (Gmail, Outlook, Apple Mail, etc.) with a pre-filled
-   * email addressed to worshipsystems@gmail.com.
+   * email addressed to worshipsystemsconference@gmail.com.
    *
    * The subject line includes the sender's name, and the body includes
    * their name, email, and message so you can easily reply.
@@ -165,7 +165,7 @@ export default function Contact() {
               className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 sm:p-8"
             >
               <h3 className="text-xl font-bold text-white mb-6">
-                For inquiry or volunteering, send us a message 
+                For inquiry or volunteering, Send us a message 
               </h3>
 
               <div className="space-y-5">
