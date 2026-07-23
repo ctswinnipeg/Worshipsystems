@@ -1,6 +1,8 @@
 import Beston from "./Beston.jpg";
 import Kunle from "./Kunle.jpg";
 import Wole from "./Wole.jpg";
+import Joshua from "./Josh.jpeg";
+import Sola from "./Sola.jpeg";
 import PlaceHolder from "./holder.jpg";
 
 
@@ -20,7 +22,7 @@ export const SPEAKERS = [
     role: "Video, Photography & Production Expert",
     organization: "Joshua Alonge Productions", // 📝 Add organization if known
     // 📸 Replace this URL with Joshua Alonge's actual photo
-    image:PlaceHolder,
+    image:Joshua,
   },
   {
     name: "Wole Adebari",
@@ -41,7 +43,7 @@ export const SPEAKERS = [
     role: "Operations & Production Specialist",
     organization: "", // 📝 Add organization if known
     // 📸 Replace this URL with Sola Oluyemi's actual photo
-    image:PlaceHolder,
+    image:Sola,
   },
   {
     name: "Beston Uche",
