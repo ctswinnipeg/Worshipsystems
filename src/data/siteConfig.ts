@@ -197,7 +197,7 @@ export const FAQ_ITEMS = [
   {
     question: "Is there a cost to attend?",
     answer:
-      "Yes, registration is done through Eventbrite. Visit our registration page for the latest information on pricing and availability.",
+      "No, registration is done through Eventbrite. Visit our registration page for the latest information on availability.",
   },
   {
     question: "What topics will be covered?",
@@ -207,7 +207,7 @@ export const FAQ_ITEMS = [
   {
     question: "How many speakers will there be?",
     answer:
-      "We have five impactful speakers lined up: Joshua Alonge, Wole Adebari, Kunle Oluwasanmi, Sola Oluyemi, and Beston Uche. They are all bringing their unique expertise in worship technology.",
+      "We have so many impactful speakers lined up: Joshua Alonge, Wole Adebari, Kunle Oluwasanmi, Sola Oluyemi, and Beston Uche, just to name a few. They are all bringing their unique expertise in worship technology.",
   },
   {
     question: "Will there be resources after the event?",
